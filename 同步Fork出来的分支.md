@@ -1,26 +1,22 @@
-### 同步Fork出来的分支
+### 同步Fork出来的分支(命令行)
 
-1. 查看源分支是否领先于Fork出来的分支。如果是，点击Pull request：
-  ![sync Fork 1](screenshot/sync_fork/sync_fork1.png)
+1. 进入git仓库的文件夹：
+  ![sync Fork 1](screenshot/sync_fork/sync_fork1.jpg)
 
-2. 点击switching the base：
-  ![sync Fork 2](screenshot/sync_fork/sync_fork2.png)
+2. 查看远程git仓库：
+  ![sync Fork 2](screenshot/sync_fork/sync_fork2.jpg)
 
-3. 点击Create pull request：
-  ![sync Fork 3](screenshot/sync_fork/sync_fork3.png)
+  ​
+  ![sync Fork 3](screenshot/sync_fork/sync_fork3.jpg)
 
-4. 填写相关信息，发起Pull Request：
+3. 拉取远程upstream仓库的master分支：
 
-  ![sync fork4](screenshot/sync_fork/sync_fork4.png)
+  ![sync fork4](screenshot/sync_fork/sync_fork4.jpg)
 
-5. 点击Merge pull request：
+  ​
 
-  ![sync fork5](screenshot/sync_fork/sync_fork5.png)
+  ![sync fork5](screenshot/sync_fork/sync_fork5.jpg)
 
-6. 点击Confirm merge：
+4. 参看日志：
 
-  ![sync fork6](screenshot/sync_fork/sync_fork6.png)
-
-7. 合并成功：
-
-  ![sync fork7](screenshot/sync_fork/sync_fork7.png)
+  ![sync fork6](screenshot/sync_fork/sync_fork6.jpg)
