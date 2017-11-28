@@ -1,5 +1,6 @@
 ### 同步Fork出来的分支(命令行)
 
+可参考：https://gist.github.com/CristinaSolana/1885435
 1. 进入git仓库的文件夹：
   ![sync Fork 1](screenshot/sync_fork/sync_fork1.jpg)
 
