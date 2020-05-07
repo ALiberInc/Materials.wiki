@@ -1,5 +1,9 @@
 ### 在iPhone(iOS11)里配置公司邮箱
 
+以下的邮件发件服务器要改成 smtp14.gmoserver.jp
+     邮件收件服务器要改成 pop14.gmoserver.jp
+其他设置和截图一样不用改。
+
 在`设置`里点击`帐户与密码`:
 ![set mail](screenshot/set_mail/iphone/thumbnail_IMG_3441.jpg)
 
